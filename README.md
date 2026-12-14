@@ -19,7 +19,7 @@
 ### 🚀 What I'm Focused On
 
 - 🧠 **GenAI & RAG Systems**: Building metadata-aware document ingestion pipelines and custom LLM-as-a-judge evaluation frameworks.
-- 🤖 **Agentic Architectures**: Developing desktop & cloud coding agents powered by Model Context Protocol (MCP) and token streaming.
+- 🤖 **Multi-Agent & Agentic Architectures**: Building LangGraph multi-agent orchestrators, desktop/cloud coding agents powered by Model Context Protocol (MCP), and token streaming.
 - ⚡ **Scalable Fullstack**: Engineering event-driven cloud services (AWS SQS/Lambda) and high-throughput Node.js/TypeScript APIs.
 
 ---
@@ -30,7 +30,7 @@
 
 **AI, LLMs & Vector Search**  
 [![My Skills](https://skillicons.dev/icons?i=python,fastapi)&nbsp;](https://skillicons.dev)  
-`PgVector` · `FAISS` · `Sentence-Transformers` · `Groq API` · `AWS Bedrock` · `MCP (Model Context Protocol)` · `RAG Optimization`
+`LangGraph` · `LangChain` · `Multi-Agent Systems` · `PgVector` · `FAISS` · `Sentence-Transformers` · `Groq API` · `AWS Bedrock` · `MCP (Model Context Protocol)` · `RAG Optimization`
 
 <br/>
 
@@ -50,6 +50,7 @@
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :---: |
+| **Multi-Agent Job Search & Application Suite** | LangGraph multi-agent orchestrator coordinating job discovery, role evaluation, Hiring Manager audit, Playwright auto-apply, and fact-checked 1-page LaTeX resume tailoring. | `Python` `LangGraph` `LangChain` `Playwright` `Node.js` `LaTeX` | [Repo](https://github.com/KaushalFrancisJ/Complete-job-applier-suite) |
 | **NVIDIA NIM Desktop Coding Agent** | Desktop AI coding assistant with full-duplex asynchronous token streaming, dynamic MCP tool expansion, and local workspace management. | `Python` `Flet` `AsyncOpenAI` `MCP` | [Repo](https://github.com/KaushalFrancisJ/Coding-agent-nvidia) |
 | **Research RAG & LLM Evaluation** | End-to-end PDF RAG pipeline with custom LLM-as-a-judge evaluation engine scoring Faithfulness & Answer Relevancy in structured JSON. | `Python` `Groq` `FAISS` `Streamlit` | [Live App](https://kaushalfrancisj-research-rag-chatbot-frontendapp-5az4zw.streamlit.app/) · [Repo](https://github.com/KaushalFrancisJ/Research-RAG-Chatbot) |
 | **HabitFlow API** | High-performance habit tracking backend with timezone-aware streak tracking, Redis caching with graceful DB fallback, and Zod validation. | `TypeScript` `Node.js` `Express` `MySQL` `Redis` | [Live API](https://habitflow-ap.netlify.app) · [Repo](https://github.com/KaushalFrancisJ/Habit-Formation-Application) |
