@@ -65,7 +65,7 @@ objects = [
     b'<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>',
     b'<< /Length ' + str(len(stream)).encode() + b' >>\nstream\n' + stream + b'\nendstream',
 ]
-pdf = bytearray(b'%PDF-1.4\n')
+pdf = bytearray(b'%PDF-1.4\n%\xe2\xe3\xcf\xd3\n')
 offsets = [0]
 for number, obj in enumerate(objects, 1):
     offsets.append(len(pdf))
