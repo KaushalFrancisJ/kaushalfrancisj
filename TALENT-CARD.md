@@ -1,17 +1,15 @@
-# Kaushal Francis J · Talent card
+# Kaushal Francis J · Portfolio
 
-A self-contained, responsive profile page for the AveFold Software Engineer practical assignment. The page includes a light/dark toggle with saved preference and a keyboard-accessible project explorer.
+The root `index.html` is a responsive, self-contained portfolio page. It includes a saved light/dark preference, project explorer, career highlights, expandable experience, professional links, email copying and a downloadable public résumé.
 
-## Open locally
+## Run locally
 
-Open `index.html` in your browser. No installation or build step is required.
+Open `index.html` in a browser. Keep `resume.pdf` in the same directory. Clipboard access may require HTTPS or localhost. If copying is unavailable, the page displays the email for manual copying.
 
-## Verify
+## Verify and update
 
-With Node.js installed, run `node test-profile.cjs` from this folder. The tests exercise theme switching, storage fallback, project selection and keyboard navigation using a simulated DOM. Also check the page at desktop and mobile widths in your browser.
+Run `node test-profile.cjs` to exercise the theme, project selection, keyboard controls and email copy with a simulated DOM. Run `python generate-resume.py` to regenerate `resume.pdf` after editing its content. The public résumé omits the phone number.
 
-## Submission
+## Publish
 
-Open the assignment form from the original invitation. Enter the email you use for ChatGPT/Codex, add a short description, and upload a screenshot showing the Codex prompt and completed response with the device date and time visible. Exclude unrelated personal information. A GitHub or live link is optional. The local file is not a public URL.
-
-Suggested description: “I built a responsive personal profile card in HTML, CSS and JavaScript with a persistent light/dark toggle and an interactive project explorer. I tested the theme and project controls, including keyboard navigation, with automated JavaScript checks.” Update the description if you also complete visual browser testing.
+GitHub Pages can serve the root of the `main` branch. Check the deployed page on desktop and mobile, including the résumé download and external project links.

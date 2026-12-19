@@ -9,12 +9,13 @@ function element(id, project) {
     id, dataset: project ? { project } : {}, attributes: {}, listeners: {}, textContent: '',
     setAttribute(key, value) { this.attributes[key] = value; },
     addEventListener(key, handler) { this.listeners[key] = handler; },
-    focus() { this.focused = true; }
+    focus() { this.focused = true; },
+    classList: { add() {}, remove() {} }
   };
 }
 function setup(storageFails = false) {
-  const ids = Object.fromEntries(['theme','theme-label','project-title','project-description','project-stack','project-panel'].map(id => [id, element(id)]));
-  const tabs = ['rag','habit','agent'].map(name => element('tab-' + name, name));
+  const ids = Object.fromEntries(['theme','theme-label','project-title','project-description','project-stack','project-panel','project-repo','project-live','copy-email','copy-status'].map(id => [id, element(id)]));
+  const tabs = ['rag','habit','agent','jobs'].map(name => element('tab-' + name, name));
   const root = { dataset: { theme: 'dark' } };
   const saved = {};
   const localStorage = {
@@ -22,10 +23,11 @@ function setup(storageFails = false) {
     setItem(key, value) { if (storageFails) throw Error('Unavailable'); saved[key] = value; }
   };
   const document = { documentElement: root, getElementById: id => ids[id], querySelectorAll: () => tabs };
-  vm.runInNewContext(script, { document, localStorage });
-  return { ids, tabs, root, saved };
+  const clipboard = { async writeText(value) { clipboard.value = value; } };
+  vm.runInNewContext(script, { document, localStorage, navigator: { clipboard }, requestAnimationFrame: fn => fn() });
+  return { ids, tabs, root, saved, clipboard };
 }
-const { ids, tabs, root, saved } = setup();
+const { ids, tabs, root, saved, clipboard } = setup();
 assert.equal(root.dataset.theme, 'dark');
 ids.theme.listeners.click();
 assert.equal(root.dataset.theme, 'light');
@@ -43,10 +45,21 @@ assert.equal(prevented, true);
 assert.equal(tabs[2].focused, true);
 assert.equal(ids['project-title'].textContent, 'NVIDIA NIM Desktop Coding Agent');
 tabs[2].listeners.keydown({ key: 'ArrowRight', preventDefault() {} });
+assert.equal(ids['project-title'].textContent, 'Complete Job Applier Suite');
+assert.equal(ids['project-live'].hidden, true);
+assert.match(ids['project-repo'].href, /Complete-job-applier-suite/);
+tabs[3].listeners.keydown({ key: 'ArrowRight', preventDefault() {} });
 assert.equal(tabs[0].attributes['aria-selected'], 'true');
+assert.equal(ids['project-live'].hidden, false);
 const restricted = setup(true);
 restricted.ids.theme.listeners.click();
 assert.equal(restricted.root.dataset.theme, 'light');
 assert.match(html, /@media\(max-width:560px\)/);
 assert.match(html, /name="viewport"/);
-console.log('Profile tests passed: theme, storage fallback, project tabs, keyboard navigation, responsive markup.');
+assert.ok(fs.existsSync(__dirname + '/resume.pdf'));
+assert.match(html, /href="resume.pdf" download/);
+ids['copy-email'].listeners.click().then(() => {
+  assert.equal(clipboard.value, 'jkfrancis2003@gmail.com');
+  assert.equal(ids['copy-status'].textContent, 'Email copied to clipboard.');
+  console.log('Profile tests passed: theme, project links, tabs, keyboard navigation, email copy and résumé download.');
+}).catch(error => { console.error(error); process.exitCode = 1; });

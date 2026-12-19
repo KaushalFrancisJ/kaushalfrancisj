@@ -1,0 +1,72 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3542 >>
+stream
+BT /F2 27 Tf 0.13 0.10 0.28 rg 1 0 0 1 48 790 Tm (Kaushal Francis J) Tj ET
+BT /F2 14 Tf 0.32 0.24 0.65 rg 1 0 0 1 48 761 Tm (Senior Associate | Software Engineer) Tj ET
+BT /F1 10 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 741 Tm (jkfrancis2003@gmail.com | github.com/KaushalFrancisJ) Tj ET
+BT /F1 10 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 726 Tm (linkedin.com/in/kaushalfrancisj) Tj ET
+BT /F2 11 Tf 0.32 0.24 0.65 rg 1 0 0 1 48 701 Tm (PROFILE) Tj ET
+0.78 0.76 0.88 RG 0.6 w 48 692 m 547 692 l S
+BT /F1 10 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 676 Tm (Full-stack software engineer building AI retrieval systems, APIs, data pipelines and LLM) Tj ET
+BT /F1 10 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 662 Tm (evaluation workflows.) Tj ET
+BT /F2 11 Tf 0.32 0.24 0.65 rg 1 0 0 1 48 638 Tm (EXPERIENCE) Tj ET
+0.78 0.76 0.88 RG 0.6 w 48 629 m 547 629 l S
+BT /F2 12 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 613 Tm (Senior Associate \(promoted from Software Engineer\)) Tj ET
+BT /F1 10 Tf 0.32 0.24 0.65 rg 1 0 0 1 48 598 Tm (Payday Suite - 4i Apps Solutions | April 2025 - Present) Tj ET
+BT /F1 10 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 583 Tm (Improved production RAG chatbot response accuracy by 40% through contextual metadata and) Tj ET
+BT /F1 10 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 569 Tm (similarity scoring improvements.) Tj ET
+BT /F1 10 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 555 Tm (Built document ingestion into PgVector using AWS Bedrock Titan embeddings and an LLM) Tj ET
+BT /F1 10 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 541 Tm (evaluation harness for faithfulness and answer relevancy.) Tj ET
+BT /F1 10 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 527 Tm (Designed asynchronous processing with AWS SQS and Lambda. Owned full-stack modules using) Tj ET
+BT /F1 10 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 513 Tm (Next.js, Node.js, Express.js and MySQL.) Tj ET
+BT /F2 11 Tf 0.32 0.24 0.65 rg 1 0 0 1 48 489 Tm (SELECTED PROJECTS) Tj ET
+0.78 0.76 0.88 RG 0.6 w 48 480 m 547 480 l S
+BT /F2 11 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 464 Tm (Complete Job Applier Suite) Tj ET
+BT /F1 10 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 449 Tm (LangGraph workflow for job discovery, role evaluation, review and fact-checked LaTeX resume) Tj ET
+BT /F1 10 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 435 Tm (tailoring. Python, LangChain, Playwright.) Tj ET
+BT /F2 11 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 421 Tm (RAG Pipeline with Custom LLM Evaluation) Tj ET
+BT /F1 10 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 406 Tm (Built PDF ingestion, chunking and FAISS retrieval with Groq generation and structured) Tj ET
+BT /F1 10 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 392 Tm (evaluation. Python, Streamlit.) Tj ET
+BT /F2 11 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 378 Tm (HabitFlow API) Tj ET
+BT /F1 10 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 363 Tm (Built a timezone-aware habit tracking API with TypeScript, Express, MySQL and Redis) Tj ET
+BT /F1 10 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 349 Tm (caching.) Tj ET
+BT /F2 11 Tf 0.32 0.24 0.65 rg 1 0 0 1 48 325 Tm (SKILLS) Tj ET
+0.78 0.76 0.88 RG 0.6 w 48 316 m 547 316 l S
+BT /F1 10 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 300 Tm (Python, TypeScript, JavaScript, SQL, LangGraph, LangChain, RAG, PgVector, FAISS, Node.js,) Tj ET
+BT /F1 10 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 286 Tm (FastAPI, React, Next.js, AWS, Docker, PostgreSQL, MySQL, Redis.) Tj ET
+BT /F2 11 Tf 0.32 0.24 0.65 rg 1 0 0 1 48 262 Tm (EDUCATION) Tj ET
+0.78 0.76 0.88 RG 0.6 w 48 253 m 547 253 l S
+BT /F2 11 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 237 Tm (B.Tech, Computer Science \(Cyber Physical Systems\)) Tj ET
+BT /F1 10 Tf 0.18 0.21 0.30 rg 1 0 0 1 48 222 Tm (Vellore Institute of Technology, Chennai | 2021 - 2025) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3990
+%%EOF

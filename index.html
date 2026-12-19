@@ -68,6 +68,28 @@
     .project p { margin:0; font-size:14px; line-height:1.55; color:var(--muted) }
     .stack { margin-top:10px; color:var(--accent); font-size:12px; font-weight:650 }
     footer { text-align:center; margin-top:18px; color:var(--muted); font-size:12px }
+    .actions { display:flex; flex-wrap:wrap; gap:9px; margin-top:18px }
+    .action { display:inline-flex; align-items:center; justify-content:center; gap:7px; border:1px solid var(--line); border-radius:10px; padding:9px 13px; background:var(--surface); color:var(--text); text-decoration:none; font-size:13px; font-weight:650; transition:transform .18s,border-color .18s }
+    .action:hover,.tab:hover { border-color:var(--accent) }
+    .action:hover { transform:translateY(-2px) }
+    .primary { background:var(--accent-bg); color:var(--accent); border-color:var(--accent) }
+    .metrics { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin-top:13px }
+    .metric { padding:14px; border:1px solid var(--line); border-radius:13px; background:var(--surface) }
+    .metric b { display:block; color:var(--accent); font-size:clamp(23px,4vw,32px); line-height:1.2; letter-spacing:-.04em }
+    .metric span { display:block; color:var(--muted); font-size:12px; line-height:1.45; margin-top:4px }
+    .project-links { display:flex; flex-wrap:wrap; gap:8px; margin-top:13px }
+    .project-links .action { padding:7px 10px }
+    .experience { display:grid; gap:10px; margin-top:13px }
+    .experience details { background:var(--surface); border:1px solid var(--line); border-radius:13px; padding:13px 15px }
+    .experience summary { cursor:pointer; font-weight:650; font-size:15px }
+    .experience p,.experience li { color:var(--muted); font-size:14px; line-height:1.55 }
+    .experience ul { padding-left:20px; margin:8px 0 0 }
+    .experience .date { color:var(--accent); font-size:12px; margin:5px 0 0 }
+    .skill-icon svg { width:19px; height:19px }
+    @keyframes reveal { from { opacity:0; transform:translateY(5px) } to { opacity:1; transform:translateY(0) } }
+    .project.reveal { animation:reveal .22s ease-out }
+    .status { font-size:12px; color:var(--accent); min-height:1em; margin-top:5px }
+    [hidden] { display:none!important }
     @media(max-width:560px) {
       .shell { width:calc(100% - 24px); padding:18px 0 26px }
       .topbar { margin-bottom:14px }
@@ -81,8 +103,10 @@
       .skill-icon { grid-row:span 2; margin:0 }
       .skill small { margin:0 }
       .caption { font-size:11px }
+      .metrics { gap:6px }
+      .metric { padding:10px 8px }
     }
-    @media(prefers-reduced-motion:reduce) { *,*::after { transition:none!important } }
+    @media(prefers-reduced-motion:reduce) { *,*::after { transition:none!important; animation:none!important } }
   </style>
 </head>
 <body>
@@ -111,13 +135,28 @@
           <h1 id="name">Kaushal Francis J</h1>
           <p class="role">Senior Associate · Software Engineer</p>
           <p class="bio">I build full-stack applications and AI-powered retrieval systems, with experience taking APIs, data pipelines and LLM evaluations into production.</p>
+          <nav class="actions" aria-label="Professional links">
+            <a class="action primary" href="resume.pdf" download>↓ Download résumé</a>
+            <button class="action" id="copy-email" type="button">Copy email</button>
+            <a class="action" href="https://github.com/KaushalFrancisJ" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a class="action" href="https://www.linkedin.com/in/kaushalfrancisj" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </nav>
+          <div class="status" id="copy-status" role="status" aria-live="polite"></div>
+        </section>
+        <section class="section" aria-labelledby="impact-heading">
+          <div class="section-head"><h2 id="impact-heading">Career highlights</h2><span class="caption">Selected impact</span></div>
+          <div class="metrics">
+            <div class="metric"><b>40%</b><span>Improvement in production RAG chatbot response accuracy</span></div>
+            <div class="metric"><b>1–5</b><span>Rating scale for automated LLM evaluation</span></div>
+            <div class="metric"><b>1024</b><span>Dimensions in enterprise document embeddings</span></div>
+          </div>
         </section>
         <section class="section" aria-labelledby="skills-heading">
           <div class="section-head"><h2 id="skills-heading">Core skills</h2><span class="caption">03 / Focus areas</span></div>
           <div class="skills">
-            <div class="skill"><span class="skill-icon" aria-hidden="true">Py</span><strong>Python</strong><small>AI pipelines &amp; APIs</small></div>
+            <div class="skill"><span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3H8a3 3 0 0 0-3 3v4h7m0 11h4a3 3 0 0 0 3-3v-4h-7M5 9H3v6h6m10 0h2V9h-6"/><path d="M9 6h.1M15 18h.1"/></svg></span><strong>Python</strong><small>AI pipelines &amp; APIs</small></div>
             <div class="skill"><span class="skill-icon" aria-hidden="true">TS</span><strong>TypeScript</strong><small>Full-stack development</small></div>
-            <div class="skill"><span class="skill-icon" aria-hidden="true">AI</span><strong>RAG systems</strong><small>Retrieval &amp; evaluation</small></div>
+            <div class="skill"><span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 4 16 4 16 0V5M4 12v6c0 4 16 4 16 0v-6"/></svg></span><strong>RAG systems</strong><small>Retrieval &amp; evaluation</small></div>
           </div>
         </section>
         <section class="section" aria-labelledby="projects-heading">
@@ -126,11 +165,23 @@
             <button class="tab" id="tab-rag" role="tab" aria-selected="true" aria-controls="project-panel" data-project="rag" type="button">RAG evaluation</button>
             <button class="tab" id="tab-habit" role="tab" aria-selected="false" aria-controls="project-panel" tabindex="-1" data-project="habit" type="button">HabitFlow API</button>
             <button class="tab" id="tab-agent" role="tab" aria-selected="false" aria-controls="project-panel" tabindex="-1" data-project="agent" type="button">Desktop agent</button>
+            <button class="tab" id="tab-jobs" role="tab" aria-selected="false" aria-controls="project-panel" tabindex="-1" data-project="jobs" type="button">Job applier suite</button>
           </div>
           <div class="project" id="project-panel" role="tabpanel" aria-labelledby="tab-rag" tabindex="0">
             <h3 id="project-title">RAG Pipeline with Custom LLM Evaluation</h3>
             <p id="project-description">Built a document retrieval pipeline and compared chunking strategies using faithfulness and answer relevancy scores.</p>
             <div class="stack" id="project-stack">Python · FAISS · Groq · Streamlit</div>
+            <div class="project-links">
+              <a class="action" id="project-repo" href="https://github.com/KaushalFrancisJ/Research-RAG-Chatbot" target="_blank" rel="noopener noreferrer">Source code ↗</a>
+              <a class="action" id="project-live" href="https://kaushalfrancisj-research-rag-chatbot-frontendapp-5az4zw.streamlit.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
+            </div>
+          </div>
+        </section>
+        <section class="section" aria-labelledby="experience-heading">
+          <div class="section-head"><h2 id="experience-heading">Experience &amp; education</h2><span class="caption">Expand for details</span></div>
+          <div class="experience">
+            <details><summary>Senior Associate · 4i Apps Solutions</summary><p class="date">April 2025 – Present</p><ul><li>Promoted from Software Engineer at Payday Suite.</li><li>Built metadata-aware retrieval, LLM evaluation and AWS event-driven processing pipelines.</li><li>Owned full-stack modules using Next.js, Node.js, Express.js and MySQL.</li></ul></details>
+            <details><summary>B.Tech · Computer Science</summary><p class="date">Vellore Institute of Technology, Chennai · 2021–2025</p><p>Computer Science with a focus on Cyber Physical Systems.</p></details>
           </div>
         </section>
       </div>
@@ -153,10 +204,21 @@
       setTheme(next);
       try { localStorage.setItem('profile-theme', next); } catch { /* Storage may be unavailable for local files. */ }
     });
+    const email = 'jkfrancis2003@gmail.com';
+    document.getElementById('copy-email').addEventListener('click', async () => {
+      const status = document.getElementById('copy-status');
+      try {
+        await navigator.clipboard.writeText(email);
+        status.textContent = 'Email copied to clipboard.';
+      } catch {
+        status.textContent = 'Email: ' + email + ' (select to copy)';
+      }
+    });
     const projects = {
-      rag: { title:'RAG Pipeline with Custom LLM Evaluation', description:'Built a document retrieval pipeline and compared chunking strategies using faithfulness and answer relevancy scores.', stack:'Python · FAISS · Groq · Streamlit' },
-      habit: { title:'Production Habit Formation API', description:'Built a habit tracking API with timezone-aware streaks, layered architecture and Redis caching with database fallback.', stack:'Node.js · TypeScript · Express.js · MySQL · Redis' },
-      agent: { title:'NVIDIA NIM Desktop Coding Agent', description:'Developed a desktop coding assistant with asynchronous token streaming, NVIDIA NIM APIs and Model Context Protocol tool integration.', stack:'Python · Flet · AsyncOpenAI · MCP' }
+      rag: { title:'RAG Pipeline with Custom LLM Evaluation', description:'Built a document retrieval pipeline and compared chunking strategies using faithfulness and answer relevancy scores.', stack:'Python · FAISS · Groq · Streamlit', repo:'https://github.com/KaushalFrancisJ/Research-RAG-Chatbot', live:'https://kaushalfrancisj-research-rag-chatbot-frontendapp-5az4zw.streamlit.app/' },
+      habit: { title:'Production Habit Formation API', description:'Built a habit tracking API with timezone-aware streaks, layered architecture and Redis caching with database fallback.', stack:'Node.js · TypeScript · Express.js · MySQL · Redis', repo:'https://github.com/KaushalFrancisJ/Habit-Formation-Application', live:'https://habitflow-ap.netlify.app' },
+      agent: { title:'NVIDIA NIM Desktop Coding Agent', description:'Developed a desktop coding assistant with asynchronous token streaming, NVIDIA NIM APIs and Model Context Protocol tool integration.', stack:'Python · Flet · AsyncOpenAI · MCP', repo:'https://github.com/KaushalFrancisJ/Coding-agent-nvidia', live:null },
+      jobs: { title:'Complete Job Applier Suite', description:'Built a unified workflow for job discovery, role evaluation, hiring-manager review and fact-checked LaTeX résumé tailoring. A local dashboard and dry-run mode support inspection before applications.', stack:'Python · LangGraph · LangChain · Playwright · LaTeX', repo:'https://github.com/KaushalFrancisJ/Complete-job-applier-suite', live:null }
     };
     const tabs = [...document.querySelectorAll('[role="tab"]')];
     function selectProject(tab) {
@@ -168,7 +230,14 @@
       document.getElementById('project-title').textContent = project.title;
       document.getElementById('project-description').textContent = project.description;
       document.getElementById('project-stack').textContent = project.stack;
+      document.getElementById('project-repo').href = project.repo;
+      const live = document.getElementById('project-live');
+      live.hidden = !project.live;
+      if (project.live) live.href = project.live;
       document.getElementById('project-panel').setAttribute('aria-labelledby', tab.id);
+      const panel = document.getElementById('project-panel');
+      panel.classList.remove('reveal');
+      requestAnimationFrame(() => panel.classList.add('reveal'));
     }
     tabs.forEach((tab, index) => {
       tab.addEventListener('click', () => selectProject(tab));
