@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kaushal Francis J, Senior Associate and software engineer specializing in AI and full-stack systems.">
+  <title>Kaushal Francis J · Profile</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg:#10101b; --panel:#1a1b2b; --surface:#222337; --text:#f2f0ff;
+      --muted:#aaaac2; --line:#34344b; --accent:#b5a4ff; --accent-bg:#30294e;
+      --glow:rgba(108,83,220,.17); --shadow:0 24px 70px #08081255;
+    }
+    [data-theme="light"] {
+      color-scheme:light;
+      --bg:#f3f1fb; --panel:#fff; --surface:#f5f3fc; --text:#202038;
+      --muted:#5d5d76; --line:#dedbec; --accent:#6043bd; --accent-bg:#eae3ff;
+      --glow:rgba(126,96,226,.13); --shadow:0 24px 70px #34305c14;
+    }
+    * { box-sizing:border-box }
+    body { margin:0; min-height:100vh; background:radial-gradient(ellipse at 12% 5%,var(--glow),transparent 45%),var(--bg); color:var(--text); font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; transition:background-color .2s,color .2s }
+    button,a { font:inherit }
+    button { cursor:pointer }
+    a { color:inherit }
+    :focus-visible { outline:3px solid var(--accent); outline-offset:4px }
+    .shell { width:min(100% - 40px,900px); margin:0 auto; padding:34px 0 44px }
+    .topbar,.brand,.theme,.eyebrow,.socials,.section-head { display:flex; align-items:center }
+    .topbar,.section-head { justify-content:space-between }
+    .topbar { margin-bottom:24px }
+    .brand { gap:10px; font-size:13px; font-weight:700; letter-spacing:.14em; text-transform:uppercase }
+    .brand-mark { display:grid; place-items:center; width:32px; height:32px; border-radius:10px; background:var(--accent-bg); color:var(--accent) }
+    svg { display:block; flex-shrink:0 }
+    .theme { gap:9px; border:1px solid var(--line); border-radius:30px; padding:8px 12px; background:var(--panel); color:var(--text); font-size:13px; font-weight:600 }
+    .switch { width:30px; height:17px; border-radius:20px; background:var(--accent-bg); border:1px solid var(--accent); position:relative }
+    .switch::after { content:""; position:absolute; width:9px; height:9px; top:3px; left:3px; border-radius:50%; background:var(--accent); transition:transform .2s }
+    [data-theme="light"] .switch::after { transform:translateX(13px) }
+    .card { background:var(--panel); border:1px solid var(--line); border-radius:24px; overflow:hidden; box-shadow:var(--shadow) }
+    .cover { height:164px; position:relative; overflow:hidden; background:linear-gradient(112deg,#242044,#493781 58%,#6552a1); }
+    .cover svg { width:100%; height:100%; position:absolute; inset:0 }
+    .cover-label { position:absolute; top:20px; left:28px; color:#e0d9ff; font-size:11px; letter-spacing:.18em; text-transform:uppercase; font-weight:700 }
+    .content { padding:0 32px 30px }
+    .monogram { position:relative; margin-top:-52px; width:104px; height:104px; border:5px solid var(--panel); border-radius:24px; display:grid; place-items:center; background:linear-gradient(145deg,#b9a5ff,#7156d7); color:#211648; font-size:35px; font-weight:800; letter-spacing:-.08em; box-shadow:0 5px 15px #15102c33 }
+    .identity { padding:16px 0 21px }
+    .eyebrow { gap:7px; color:var(--accent); font-size:11px; font-weight:750; letter-spacing:.15em; text-transform:uppercase }
+    .dot { width:7px; height:7px; background:var(--accent); border-radius:50% }
+    h1 { font-size:clamp(32px,5.5vw,52px); letter-spacing:-.055em; line-height:1.06; margin:8px 0 5px; font-weight:760 }
+    .role { margin:0; font-size:clamp(16px,2.7vw,21px); font-weight:600; color:var(--muted) }
+    .bio { max-width:680px; line-height:1.65; margin:15px 0 0; color:var(--muted); font-size:15px }
+    .socials { flex-wrap:wrap; gap:9px; margin-top:18px }
+    .link { text-decoration:none; display:inline-flex; align-items:center; gap:7px; border:1px solid var(--line); border-radius:10px; padding:9px 12px; font-size:13px; font-weight:650; background:var(--surface) }
+    .link:hover,.theme:hover { border-color:var(--accent) }
+    .section { border-top:1px solid var(--line); padding-top:21px; margin-top:2px }
+    .section + .section { margin-top:23px }
+    h2 { font-size:17px; margin:0; letter-spacing:-.025em }
+    .caption { color:var(--muted); font-size:12px }
+    .skills { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin-top:13px }
+    .skill { background:var(--surface); border:1px solid var(--line); border-radius:13px; padding:14px; min-width:0 }
+    .skill-icon { width:30px; height:30px; border-radius:9px; background:var(--accent-bg); color:var(--accent); display:grid; place-items:center; margin-bottom:9px; font-size:13px; font-weight:800 }
+    .skill strong,.skill small { display:block }
+    .skill strong { font-size:15px }
+    .skill small { margin-top:3px; color:var(--muted); font-size:12px; line-height:1.4 }
+    .tabs { display:flex; flex-wrap:wrap; gap:7px; margin:13px 0 10px }
+    .tab { border:1px solid var(--line); background:transparent; color:var(--muted); padding:8px 11px; border-radius:20px; font-size:12px; font-weight:650 }
+    .tab[aria-selected="true"] { background:var(--accent-bg); border-color:var(--accent); color:var(--accent) }
+    .project { border:1px solid var(--line); background:var(--surface); border-radius:13px; padding:15px 16px }
+    .project h3 { margin:0 0 5px; font-size:16px }
+    .project p { margin:0; font-size:14px; line-height:1.55; color:var(--muted) }
+    .stack { margin-top:10px; color:var(--accent); font-size:12px; font-weight:650 }
+    footer { text-align:center; margin-top:18px; color:var(--muted); font-size:12px }
+    @media(max-width:560px) {
+      .shell { width:calc(100% - 24px); padding:18px 0 26px }
+      .topbar { margin-bottom:14px }
+      .card { border-radius:19px }
+      .cover { height:128px }
+      .cover-label { left:18px; top:14px }
+      .content { padding:0 17px 20px }
+      .monogram { width:84px; height:84px; margin-top:-42px; font-size:29px; border-radius:20px }
+      .skills { grid-template-columns:1fr; gap:7px }
+      .skill { display:grid; grid-template-columns:32px 1fr; column-gap:10px; align-items:center; padding:9px 11px }
+      .skill-icon { grid-row:span 2; margin:0 }
+      .skill small { margin:0 }
+      .caption { font-size:11px }
+    }
+    @media(prefers-reduced-motion:reduce) { *,*::after { transition:none!important } }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></svg></span> Talent card</div>
+      <button class="theme" id="theme" type="button" aria-pressed="false" aria-label="Enable light mode"><span id="theme-label">Light mode</span><span class="switch" aria-hidden="true"></span></button>
+    </header>
+    <main class="card">
+      <div class="cover" aria-hidden="true">
+        <span class="cover-label">Engineering profile / 01</span>
+        <svg viewBox="0 0 900 164" preserveAspectRatio="xMidYMid slice" fill="none">
+          <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#d4caff" stroke-opacity=".12"/></pattern><linearGradient id="fade"><stop stop-color="#e4daff" stop-opacity=".12"/><stop offset="1" stop-color="#e4daff" stop-opacity=".75"/></linearGradient></defs>
+          <path fill="url(#grid)" d="M0 0h900v164H0z"/>
+          <g stroke="url(#fade)" stroke-width="1.1" transform="translate(710 80) rotate(-18)">
+            <ellipse rx="210" ry="35"/><ellipse rx="210" ry="55"/><ellipse rx="210" ry="76"/><ellipse rx="210" ry="99"/><ellipse rx="210" ry="124"/><ellipse rx="210" ry="150"/>
+            <ellipse rx="42" ry="150"/><ellipse rx="80" ry="150"/><ellipse rx="120" ry="150"/><ellipse rx="162" ry="150"/>
+          </g>
+          <circle cx="585" cy="49" r="4" fill="#e4daff"/><circle cx="805" cy="126" r="3" fill="#e4daff"/>
+        </svg>
+      </div>
+      <div class="content">
+        <div class="monogram" aria-hidden="true">KF</div>
+        <section class="identity" aria-labelledby="name">
+          <div class="eyebrow"><span class="dot"></span> Software engineering</div>
+          <h1 id="name">Kaushal Francis J</h1>
+          <p class="role">Senior Associate · Software Engineer</p>
+          <p class="bio">I build full-stack applications and AI-powered retrieval systems, with experience taking APIs, data pipelines and LLM evaluations into production.</p>
+        </section>
+        <section class="section" aria-labelledby="skills-heading">
+          <div class="section-head"><h2 id="skills-heading">Core skills</h2><span class="caption">03 / Focus areas</span></div>
+          <div class="skills">
+            <div class="skill"><span class="skill-icon" aria-hidden="true">Py</span><strong>Python</strong><small>AI pipelines &amp; APIs</small></div>
+            <div class="skill"><span class="skill-icon" aria-hidden="true">TS</span><strong>TypeScript</strong><small>Full-stack development</small></div>
+            <div class="skill"><span class="skill-icon" aria-hidden="true">AI</span><strong>RAG systems</strong><small>Retrieval &amp; evaluation</small></div>
+          </div>
+        </section>
+        <section class="section" aria-labelledby="projects-heading">
+          <div class="section-head"><h2 id="projects-heading">Project explorer</h2><span class="caption">Select a project</span></div>
+          <div class="tabs" role="tablist" aria-label="Projects">
+            <button class="tab" id="tab-rag" role="tab" aria-selected="true" aria-controls="project-panel" data-project="rag" type="button">RAG evaluation</button>
+            <button class="tab" id="tab-habit" role="tab" aria-selected="false" aria-controls="project-panel" tabindex="-1" data-project="habit" type="button">HabitFlow API</button>
+            <button class="tab" id="tab-agent" role="tab" aria-selected="false" aria-controls="project-panel" tabindex="-1" data-project="agent" type="button">Desktop agent</button>
+          </div>
+          <div class="project" id="project-panel" role="tabpanel" aria-labelledby="tab-rag" tabindex="0">
+            <h3 id="project-title">RAG Pipeline with Custom LLM Evaluation</h3>
+            <p id="project-description">Built a document retrieval pipeline and compared chunking strategies using faithfulness and answer relevancy scores.</p>
+            <div class="stack" id="project-stack">Python · FAISS · Groq · Streamlit</div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer>Kaushal Francis J · Personal profile</footer>
+  </div>
+  <script>
+    const root = document.documentElement;
+    const themeButton = document.getElementById('theme');
+    function setTheme(theme) {
+      const light = theme === 'light';
+      root.dataset.theme = light ? 'light' : 'dark';
+      themeButton.setAttribute('aria-pressed', String(light));
+      themeButton.setAttribute('aria-label', light ? 'Enable dark mode' : 'Enable light mode');
+      document.getElementById('theme-label').textContent = light ? 'Dark mode' : 'Light mode';
+    }
+    try { setTheme(localStorage.getItem('profile-theme') || 'dark'); } catch { setTheme('dark'); }
+    themeButton.addEventListener('click', () => {
+      const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      setTheme(next);
+      try { localStorage.setItem('profile-theme', next); } catch { /* Storage may be unavailable for local files. */ }
+    });
+    const projects = {
+      rag: { title:'RAG Pipeline with Custom LLM Evaluation', description:'Built a document retrieval pipeline and compared chunking strategies using faithfulness and answer relevancy scores.', stack:'Python · FAISS · Groq · Streamlit' },
+      habit: { title:'Production Habit Formation API', description:'Built a habit tracking API with timezone-aware streaks, layered architecture and Redis caching with database fallback.', stack:'Node.js · TypeScript · Express.js · MySQL · Redis' },
+      agent: { title:'NVIDIA NIM Desktop Coding Agent', description:'Developed a desktop coding assistant with asynchronous token streaming, NVIDIA NIM APIs and Model Context Protocol tool integration.', stack:'Python · Flet · AsyncOpenAI · MCP' }
+    };
+    const tabs = [...document.querySelectorAll('[role="tab"]')];
+    function selectProject(tab) {
+      const project = projects[tab.dataset.project];
+      tabs.forEach(item => {
+        item.setAttribute('aria-selected', String(item === tab));
+        item.tabIndex = item === tab ? 0 : -1;
+      });
+      document.getElementById('project-title').textContent = project.title;
+      document.getElementById('project-description').textContent = project.description;
+      document.getElementById('project-stack').textContent = project.stack;
+      document.getElementById('project-panel').setAttribute('aria-labelledby', tab.id);
+    }
+    tabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => selectProject(tab));
+      tab.addEventListener('keydown', event => {
+        let target;
+        if (event.key === 'ArrowRight') target = (index + 1) % tabs.length;
+        else if (event.key === 'ArrowLeft') target = (index + tabs.length - 1) % tabs.length;
+        else if (event.key === 'Home') target = 0;
+        else if (event.key === 'End') target = tabs.length - 1;
+        else return;
+        event.preventDefault();
+        selectProject(tabs[target]);
+        tabs[target].focus();
+      });
+    });
+  </script>
+</body>
+</html>
